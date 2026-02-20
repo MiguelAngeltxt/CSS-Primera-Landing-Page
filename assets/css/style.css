@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+
+.body {
+    background: linear-gradient(0deg, rgb(218, 48, 93), rgb(137, 40, 229));;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background: linear-gradient(0deg,  rgb(137, 40, 229), rgb(218, 48, 93));
+    width: 100%;
+    height: 7vh;
+}
+
+.nav-logo-img{
+    margin: 20px;
+    filter: drop-shadow(0 0 2px black);
+    cursor: pointer;
+}
+
+.main{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-title{
+    font-family: "Jersey 25", sans-serif;
+  font-size: 20vh;
+  color: #40a1c7;
+  -webkit-text-stroke: 3px #0d24a7;
+  text-align: center;
+}
+
+.plataformas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    margin-top: 50px;
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 20px; 
+    padding: 8vh;
+    width: 80%;
+}
+
+.plataformas-title{
+    display: flex;
+    align-items: center;
+    font-family: "Jersey 25", sans-serif;
+    font-size: 5vh;
+    color: #aa1c8b;
+    margin: 0;
+}
+
+.plataformas-links{
+    display: flex;
+    gap: 50px;
+}
+
+.plataforma-link{
+    background-color: rgb(255, 255, 255, 0.9);
+    border-radius: 10px;
+    width: 30vh;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-decoration: none;
+    position: relative;
+}
+
+.plataforma-link:hover {
+    background-color: rgb(255, 255, 255, 0.4);
+    transform: scale(1.05);
+}
+
+.plataforma-img{
+    width: 17vh;
+    filter: drop-shadow(0 0 1px black);
+    transition: transform 0.3s ease;
+}
+
+.plataforma-text{
+    font-family: "Jersey 25", sans-serif;
+    font-size: 2.5vh;
+    color: rgb(0, 0, 0, 0.8);
+    margin: 0;
+    position: absolute;
+    bottom: 10px;
+}
+
+.teams-logo{
+width: 10vh;
+}
+
+.footer{
+    display: flex;
+    background: linear-gradient(0deg,  rgb(137, 40, 229), rgb(218, 48, 93));
+    width: 100%;
+    height: 7vh;
+    padding: 10px;
+    justify-content:center;
+    gap: 20%;
+    margin-top: 10vh;
+}
+
+.footer-title{
+    font-family: "Jersey 25", sans-serif;
+    font-size: 2.5vh;
+    color: #000000;
+    margin: 0;
+}
+
+.footer-redes{
+    display: flex;
+    gap: 20px;
+}
+
+.footer-icon{
+    width: 30px;
+    filter: drop-shadow(0 0 2px black);
+    transition: transform 0.3s ease;
+}
+
+.footer-link:hover .footer-icon {
+    transform: scale(1.2);
+}
